@@ -39,7 +39,9 @@ skill_names = [
   "AWS S3",
   "Stimulus",
   "Action Mailer",
-  "i18n"
+  "i18n",
+  "MkDocs",
+  "CSS"
 ]
 
 skills = skill_names.each_with_index.to_h do |name, index|
@@ -140,6 +142,27 @@ projects_data = [
   image_prefix: "video-downloader",
   captions: [
     "Video Downloader Overview"
+  ]
+},
+{
+  name: "MkDocs Shared Notes",
+  summary: "使用 MkDocs Material 建立的個人筆記網站，整理程式技術、軟體工具、工作與生活知識。",
+  description: <<~TEXT,
+    使用 MkDocs Material 建立個人筆記網站，並透過 GitHub Pages 部署。
+    整理程式開發、Linux、軟體工具、工作與生活等不同領域的知識。
+    使用 CSS 與 JavaScript 客製化網站外觀與互動功能。
+    啟用 MkDocs Material 內建深色模式，並調整網站主題配色。
+    以分類清楚、精簡且易於查閱為原則，持續整理與維護個人知識庫。
+  TEXT
+  github: "https://github.com/a892842486/shared-notes",
+  live_demo: "https://a892842486.github.io/shared-notes/",
+  skills: [
+    "MkDocs", "CSS", "JavaScript"
+  ],
+  image_prefix: "mkdocs-shared-notes",
+  captions: [
+    "Shared Notes Home Page",
+    "Shared Notes Dark Mode"
   ]
 }
 ]
