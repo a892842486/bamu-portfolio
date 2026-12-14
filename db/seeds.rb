@@ -28,20 +28,37 @@ profile_link.save!
 
 # Skills
 skill_names = [
+  # Programming Languages
   "Ruby",
-  "Ruby on Rails",
   "JavaScript",
+  "TypeScript",
   "Python",
-  "Tailwind CSS",
+
+  # Frameworks
+  "Ruby on Rails",
+  "React",
+
+  # Database
   "PostgreSQL",
+
+  # Frontend
+  "CSS",
+  "Tailwind CSS",
+  "Stimulus",
+
+  # Build & Cross-platform
+  "Vite",
+  "Tauri",
+
+  # Rails Ecosystem
   "Devise",
   "Active Storage",
   "AWS S3",
-  "Stimulus",
   "Action Mailer",
   "i18n",
-  "MkDocs",
-  "CSS"
+
+  # Documentation
+  "MkDocs"
 ]
 
 skills = skill_names.each_with_index.to_h do |name, index|
@@ -103,68 +120,103 @@ projects_data = [
       "Skills Management (it can drag)"
     ]
   },
-{
-  name: "Reading Blog",
-  summary: "以 Ruby on Rails 開發的閱讀筆記系統，支援書籍搜尋、圖片管理、資料備份與深色模式。",
-  description: <<~TEXT,
+  {
+    name: "Reading Blog",
+    summary: "以 Ruby on Rails 開發的閱讀筆記系統，支援書籍搜尋、圖片管理、資料備份與深色模式。",
+    description: <<~TEXT,
     在 Bamu Portfolio 專案中擴充閱讀筆記系統，展示個人閱讀紀錄與書籍心得。
     提供書籍搜尋、Featured Readings 與閱讀筆記詳細頁面。
     建立 Admin 後台，支援閱讀資料新增、編輯、刪除，以及多張圖片上傳與管理。
     使用 Active Storage 管理圖片，並提供閱讀資料備份與還原功能。
     使用 Tailwind CSS 與 Stimulus 實作網站深色模式切換。
   TEXT
-  github: "https://github.com/a892842486/bamu-portfolio",
-  skills: [
-    "Ruby", "Ruby on Rails", "JavaScript", "Tailwind CSS",
-    "PostgreSQL", "Active Storage", "Stimulus"
-  ],
-  image_prefix: "reading-blog",
-  captions: [
-    "Reading Blog Index",
-    "Reading Details",
-    "Reading Search",
-    "Reading Management",
-    "Reading Blog Dark Mode"
-  ]
-},
-{
-  name: "Video Downloader",
-  summary: "使用 Chrome Extension 與 Python 開發的網頁影片下載工具，支援影片偵測、多任務下載與進度管理。",
-  description: <<~TEXT,
+    github: "https://github.com/a892842486/bamu-portfolio",
+    skills: [
+      "Ruby", "Ruby on Rails", "JavaScript", "Tailwind CSS",
+      "PostgreSQL", "Active Storage", "Stimulus"
+    ],
+    image_prefix: "reading-blog",
+    captions: [
+      "Reading Blog Index",
+      "Reading Details",
+      "Reading Search",
+      "Reading Management",
+      "Reading Blog Dark Mode"
+    ]
+  },
+  {
+    name: "Video Downloader",
+    summary: "使用 Chrome Extension 與 Python 開發的網頁影片下載工具，支援影片偵測、多任務下載與進度管理。",
+    description: <<~TEXT,
     使用 Chrome Extension Manifest V3 開發瀏覽器影片下載工具。
     透過 Chrome Native Messaging 與 Python 通訊，整合 yt-dlp 和 FFmpeg 執行影片下載及影音合併。
     支援網頁影片偵測、下載進度顯示、多任務管理、取消下載及下載紀錄管理。
   TEXT
-  github: "https://github.com/a892842486/video-downloader",
-  skills: [
-    "JavaScript", "Python"
-  ],
-  image_prefix: "video-downloader",
-  captions: [
-    "Video Downloader Overview"
-  ]
-},
-{
-  name: "MkDocs Shared Notes",
-  summary: "使用 MkDocs Material 建立的個人筆記網站，整理程式技術、軟體工具、工作與生活知識。",
-  description: <<~TEXT,
+    github: "https://github.com/a892842486/video-downloader",
+    skills: [
+      "JavaScript", "Python"
+    ],
+    image_prefix: "video-downloader",
+    captions: [
+      "Video Downloader Overview"
+    ]
+  },
+  {
+    name: "MkDocs Shared Notes",
+    summary: "使用 MkDocs Material 建立的個人筆記網站，整理程式技術、軟體工具、工作與生活知識。",
+    description: <<~TEXT,
     使用 MkDocs Material 建立個人筆記網站，並透過 GitHub Pages 部署。
     整理程式開發、Linux、軟體工具、工作與生活等不同領域的知識。
     使用 CSS 與 JavaScript 客製化網站外觀與互動功能。
     啟用 MkDocs Material 內建深色模式，並調整網站主題配色。
     以分類清楚、精簡且易於查閱為原則，持續整理與維護個人知識庫。
   TEXT
-  github: "https://github.com/a892842486/shared-notes",
-  live_demo: "https://a892842486.github.io/shared-notes/",
-  skills: [
-    "MkDocs", "CSS", "JavaScript"
-  ],
-  image_prefix: "mkdocs-shared-notes",
-  captions: [
-    "Shared Notes Home Page",
-    "Shared Notes Dark Mode"
-  ]
-}
+    github: "https://github.com/a892842486/shared-notes",
+    live_demo: "https://a892842486.github.io/shared-notes/",
+    skills: [
+      "MkDocs", "CSS", "JavaScript"
+    ],
+    image_prefix: "mkdocs-shared-notes",
+    captions: [
+      "Shared Notes Home Page",
+      "Shared Notes Dark Mode"
+    ]
+  },
+  {
+    name: "日常手帖",
+    summary: "使用 React、TypeScript 與 Tauri 開發的跨平台個人生產力工具，整合番茄鐘、每日打卡、工作代辦、自由便籤與行事曆等功能。",
+    description: <<~TEXT,
+    1.主要功能：番茄鐘、每日打卡、工作代辦、自由便籤、行事曆。
+    2.小工具：碼表、倒數計時(可隱藏)。
+    3.紀錄：累積番茄和完成代辦會變成今日專注成果，可直觀的看看今天是怎麼過的。
+    4.支援：包含台語共10種語言、15種主題、10種字體、可自訂待機顏文字。
+    5.可拖移：導航欄可自由拖移，換成自己喜歡的順序。
+    6.匯出：可匯出/匯入紀錄，跨裝置移動。
+
+  TEXT
+    github: "https://github.com/a892842486/daily-workspace",
+    skills: [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vite",
+      "CSS",
+      "Tailwind CSS",
+      "Tauri"
+    ],
+    image_prefix: "daily-workspace",
+    captions: [
+      "Calendar",
+      "Countdown",
+      "Free Notes",
+      "Pomodoro",
+      "Records",
+      "Settings",
+      "Stopwatch",
+      "Workspace",
+      "Backup"
+    ]
+  }
 ]
 
 projects_data.each do |data|
@@ -226,7 +278,7 @@ projects_data.each do |data|
           project_image.image.attach(
             io: file,
             filename: File.basename(image_files.first),
-            content_type: "image/png"
+            content_type: Marcel::MimeType.for(image_files.first)
           )
         end
 
